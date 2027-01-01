@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "connector": "files",
+      "action": "write",
+      "params": { "path": "note.txt", "content": "hello from a confirmed workflow\n" }
+    }
+  ]
+}

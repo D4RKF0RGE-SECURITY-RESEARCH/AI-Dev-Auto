@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "connector": "files",
+      "action": "read",
+      "params": { "path": "note.txt" }
+    }
+  ]
+}

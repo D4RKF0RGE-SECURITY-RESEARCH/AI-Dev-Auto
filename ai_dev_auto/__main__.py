@@ -1,0 +1,4 @@
+from ai_dev_auto.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
